@@ -23,7 +23,7 @@ const products = [
     tagline: 'A true-crime whodunit where you investigate and profile criminal minds.',
     description:
       'Assume the role of an investigative journalist pursuing cold cases through live AI-powered conversations. Build psychological profiles, form hypotheses, and predict criminal behavior in 45-60 minute true-crime sessions via chatbot platforms. Each case features AI characters with their own knowledge, secrets, and psychology—they engage you in lively conversation, sometimes cooperating, sometimes protecting their interests, sometimes trying to mislead you. You parachute into a complex web of relationships where curiosity, empathy, and systemic thinking help you find the killer and understand their motivations. All cases are based on real investigations from FBI files, court records, and news reports—carefully rebuilt and sanitized.',
-    status: 'coming-soon' as const,
+    status: 'live' as const,
     url: 'https://killercatch.ai',
   },
 ]
