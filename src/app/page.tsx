@@ -6,7 +6,7 @@ const products = [
     tagline: 'AI intelligence platform for professional board members.',
     description:
       'Designed for professionals managing portfolios of 3-8 boards. Unlike generic AI assistants, MyBoards.ai proactively monitors, analyzes, and alerts you to critical developments across all your boards—while maintaining ultra-private workspaces for sensitive intelligence you cannot share in official portals. Upload meeting transcripts, minutes, and email threads to automatically build comprehensive stakeholder profiles. Get coalition mapping and vote prediction for important decisions like CEO succession, M&A, and strategic pivots. Spend less time analyzing voting patterns and more time building winning negotiation strategies.',
-    status: 'coming-soon' as const,
+    status: 'live' as const,
     url: 'https://myboards.ai',
   },
   {
